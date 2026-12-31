@@ -11,7 +11,7 @@ Download the official NeurX Desktop App for Windows.
 ### For Windows Users
 
 1.  Go to the **Releases** section on the right side of this page.
-2.  Download the latest file: `neurx_1.0.8_x64-setup.exe`
+2.  Download the latest file: `neurx_1.0.1_x64-setup.exe`
 3.  Double-click the downloaded `.exe` file.
 4.  Click **Yes** if Windows asks for permission.
 5.  Click **Next > Install > Finish**.
